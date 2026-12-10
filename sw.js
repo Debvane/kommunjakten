@@ -1,5 +1,5 @@
 const PREFIX = "kommunjakten-";
-const CACHE = PREFIX + "c7d61e33f6be";
+const CACHE = PREFIX + "b3cbf361b625";
 const FILES = ["./", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "icon-maskable-192.png", "icon-maskable-512.png", "manifest.webmanifest"];
 
 self.addEventListener("install", e => e.waitUntil(
